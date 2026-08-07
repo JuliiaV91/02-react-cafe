@@ -5,7 +5,6 @@ interface VoteStatsProps {
   totalVotes: number;
   positiveRate: number;
 }
-
 function VoteStats({ votes, totalVotes, positiveRate }: VoteStatsProps) {
   return (
     <div className={styles.container}>
